@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrendVibe | Modern Fashion</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">TrendVibe</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#trends">Trends</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="fade-up">Elegance in Every Stitch</h1>
+            <p class="fade-up delay-1">Discover the new standard of modern minimalistic fashion. Curated for the bold, designed for the elegant.</p>
+            <a href="#about" class="btn fade-up delay-2">Explore Collection</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="about-grid">
+            <div class="about-image fade-up">
+                <img src="{{ url_for('static', filename='images/fashion_about_img_1773236643258.png') }}" alt="Fashion Studio">
+            </div>
+            <div class="about-text fade-up delay-1">
+                <h2>The Art of Minimalism</h2>
+                <p>TrendVibe was born out of a desire for simplicity and elegance. In a world of fast fashion, we focus on timeless pieces, high-quality fabrics, and a neutral palette that flatters every silhouette.</p>
+                <p>Every collection is thoughtfully curated to provide a seamless wardrobe experience, ensuring you always look effortlessly chic.</p>
+                <a href="#contact" class="link-btn">Learn More <span>&rarr;</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section-padding bg-secondary">
+        <div class="section-title fade-up">
+            <h2>Curated Aesthetics</h2>
+            <p>Explore our recent editorials.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item fade-up">
+                <img src="{{ url_for('static', filename='images/fashion_gallery_1_1773236659502.png') }}" alt="Accessories Editorial">
+                <div class="overlay">
+                    <span>Details</span>
+                </div>
+            </div>
+            <div class="gallery-item fade-up delay-1">
+                <img src="{{ url_for('static', filename='images/fashion_gallery_2_1773236679670.png') }}" alt="Fashion Editorial">
+                <div class="overlay">
+                    <span>Editorials</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trends Section -->
+    <section id="trends" class="trends section-padding">
+        <div class="section-title fade-up">
+            <h2>Latest Trends</h2>
+            <p>Urban street style meets high fashion.</p>
+        </div>
+        <div class="trends-grid">
+            <div class="trend-card fade-up">
+                <img src="{{ url_for('static', filename='images/fashion_trends_1_1773236715326.png') }}" alt="Urban Trench Coat">
+                <div class="trend-info">
+                    <h3>The Urban Trench</h3>
+                    <p>Redefining outerwear with soft pastels and bold cuts.</p>
+                </div>
+            </div>
+            <div class="trend-card fade-up delay-1">
+                <img src="{{ url_for('static', filename='images/fashion_trends_2_1773236734690.png') }}" alt="Summer Minimalist Wear">
+                <div class="trend-info">
+                    <h3>Summer Minimalism</h3>
+                    <p>Breathable fabrics in chic sunset hues.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding bg-secondary">
+        <div class="section-title fade-up">
+            <h2>Get in Touch</h2>
+            <p>We'd love to hear from you. Reach out for collaborations or inquiries.</p>
+        </div>
+        <div class="contact-container fade-up delay-1">
+            <form class="contact-form" action="#" method="POST">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 TrendVibe. All rights reserved. Designed with ❤️</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
